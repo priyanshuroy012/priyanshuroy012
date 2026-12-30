@@ -14,7 +14,7 @@
 
 <!-- Typing SVG (Cerulean Blue) -->
 <a href="https://github.com/priyanshuroy012">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00A8E8&center=true&vCenter=true&width=760&height=48&lines=B.Tech+CSE+(AI)+%40+IGDTUW;1st+Prize+%E2%80%94+ISEA+(MeitY)+Digital+Forensics;Published+Researcher+%E2%80%94+Tri-Log+Correlation+Framework;Building+Secure%2C+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00A8E8&center=true&vCenter=true&width=760&height=48&lines=B.Tech+CSE+(AI)+%40+IGDTUW;Published+Researcher+%E2%80%94+Tri-Log+Correlation+Framework;Building+Secure%2C+Intelligent+Systems" alt="Typing SVG" />
 </a>
 
 <br/>
