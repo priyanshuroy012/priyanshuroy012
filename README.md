@@ -44,13 +44,3 @@ class PriyanshuRoy:
     domains   = ["Machine Learning", "Cybersecurity", "Digital Forensics", "Cloud"]
     focus     = "Building systems that are smart enough to learn & secure enough to trust."
     status    = "Training bert-tiny | Competing in India AI Open (Round 2)"
----
-
-## `01` About Me
-
-```python
-class PriyanshuRoy:
-    education = "B.Tech CSE (AI) @ IGDTUW"
-    domains   = ["Machine Learning", "Cybersecurity", "Digital Forensics", "Cloud"]
-    focus     = "Building systems that are smart enough to learn & secure enough to trust."
-    status    = "Training bert-tiny | Competing in India AI Open (Round 2)"
