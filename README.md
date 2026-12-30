@@ -1,33 +1,25 @@
-<!-- ============================================================
-  GITHUB PROFILE README — Priyanshu Roy
-  Theme: Pitch Black (#030305) + Cerulean Blue (#38BDF8) + Neon Rose (#FF2E97)
-  Setup: priyanshuroy012/priyanshuroy012/README.md
-  Asset: Upload the generated banner as banner.png in the repo root.
-  ✏️ Search for "✏️" to update your LinkedIn & Gmail links.
-============================================================= -->
-
 <div align="center">
 
-<!-- Custom Hero Banner -->
-<img src="./banner.png" width="100%" alt="Priyanshu Roy Banner"/>
+<img src="assets/header.svg" width="100%" alt="Priyanshu Roy — AI, Machine Learning, Cybersecurity and Digital Forensics"/>
 
-<!-- Typing SVG (Neon Rose) -->
+<h3>AI &amp; Machine Learning &nbsp;|&nbsp; Cybersecurity &amp; Digital Forensics &nbsp;|&nbsp; Applied Research</h3>
+
 <a href="https://github.com/priyanshuroy012">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2600&pause=900&color=FF2E97&center=true&vCenter=true&width=760&height=46&lines=B.Tech+CSE+(AI)+%40+IGDTUW;1st+Prize+%E2%80%94+ISEA+(MeitY)+Digital+Forensics;Published+Researcher+%E2%80%94+Tri-Log+Correlation+Framework;AI%2FML+%E2%80%A2+Cybersecurity+%E2%80%A2+Digital+Forensics+%E2%80%A2+Cloud" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=69C8FF&center=true&vCenter=true&width=800&height=50&lines=B.Tech+CSE+(AI)+%40+IGDTUW;Research+Paper+Accepted+%E2%80%94+ADCIS+2026+%7C+Springer+LNNS;1st+Prize+%E2%80%94+ISEA+(MeitY)+Digital+Forensics;Building+Explainable+ML+%26+Secure+Systems;Machine+Learning+%E2%80%A2+Forensics+%E2%80%A2+Cloud+Security" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=priyanshuroy012&label=PROFILE%20VIEWS&color=38BDF8&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/priyanshuroy012?label=FOLLOWERS&style=for-the-badge&logo=github&color=0A0A0F" alt="followers"/>
-<img src="https://img.shields.io/github/stars/priyanshuroy012?label=STARS&style=for-the-badge&logo=github&color=FF2E97" alt="stars"/>
+<img src="https://komarev.com/ghpvc/?username=priyanshuroy012&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/priyanshuroy012?label=Followers&style=for-the-badge&logo=github&color=EC4899" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/priyanshuroy012?label=Stars&style=for-the-badge&logo=github&color=3B82F6" alt="GitHub stars"/>
 
 <br/><br/>
 
-<!-- ✏️ Replace with your actual LinkedIn, Gmail, and Portfolio links -->
-<a href="https://www.linkedin.com/in/your-linkedin-here/"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/></a>
-<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF2E97?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/></a>
-<a href="https://priyanshuroy012.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=githubpages&logoColor=030305"/></a>
+<a href="https://www.linkedin.com/in/priyanshu-roy-937324326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:priyanshu.roy0512@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://priyanshuroy012.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
+<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
 </div>
 
@@ -35,236 +27,161 @@
 
 ---
 
-## `01` // ABOUT ME
+## 👩‍💻 About Me
 
-> **I don't just train models—I harden them, audit them, and ship them.**
-
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (AI)** at **Indira Gandhi Delhi Technical University for Women (IGDTUW)**
-- 🏆 **1st Prize (National Level)** — **ISEA (MeitY) Digital Forensics Internship**
-- 📄 **Published Researcher** — Co-authored the **Tri-Log Correlation Framework** (GPS, CDR & IPDR anomaly detection for Android devices), accepted for international conference publication
-- 🔥 **Currently Exploring** — Agentic AI architectures, offline computer vision & vector retrieval, lightweight NLP (`bert-tiny`), and AWS cloud backends
-
-<br/>
-
----
-
-## `02` // RESEARCH SPOTLIGHT
-
-> ### **Tri-Log Correlation Framework for Anomaly Detection in Android Devices**
-> *Co-authored Research Paper · Accepted for International Conference Publication (2026)*  
-> Integrates **GPS, CDR, and IPDR** logs into a unified investigative pipeline to correlate spatiotemporal and network artifacts for forensic timeline reconstruction and anomaly detection.  
-> 🔗 [**Explore the Repository →**](https://github.com/priyanshuroy012/TRI_log-IPDR-CDR-GPS-)
-
-<br/>
-
----
-
-## `03` // TECHNICAL ARSENAL
-
-### Languages & Core
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=dark" alt="Languages"/>
-</p>
-
-### AI, Machine Learning & Computer Vision
-| | | |
-|---|---|---|
-| Machine Learning | Deep Learning | Natural Language Processing (NLP) |
-| PyTorch & Hugging Face (`bert-tiny`) | LightGBM & Optuna | Scikit-learn & NumPy |
-| Computer Vision (`SCRFD`, `ArcFace`) | Vector Retrieval (`FAISS`) | Model Evaluation & Optimization |
-
-### Cybersecurity & Digital Forensics
-| | | |
-|---|---|---|
-| Digital Forensics | Steganography & Steganalysis | Vulnerability Auditing |
-| Log Correlation (`GPS`, `CDR`, `IPDR`) | Fraud & Phishing Detection | `SQLCipher` Encryption |
-
-### Backend, Cloud & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,aws,postgres,dynamodb,sqlite&theme=dark" alt="Backend and Cloud"/>
-</p>
-
-- **Cloud & APIs:** `FastAPI` · `Streamlit` · `AWS (API Gateway, Amplify, DynamoDB, SNS)` · `RESTful APIs`
-- **Databases & Vector Stores:** `PostgreSQL (pgvector)` · `DynamoDB` · `SQLCipher` · `FAISS`
-
-### Tools & Environment
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,anaconda&theme=dark" alt="Tools"/>
-</p>
-
-- `Jupyter Notebook` · `Git Bash (MINGW64)` · `VS Code` · `Git & GitHub` · `Python Virtual Environments`
-
-<br/>
-
----
-
-## `04` // FEATURED PROJECTS
-
-<div align="center">
 <table>
 <tr>
-<td align="center" width="50%">
+<td width="62%">
 
-### 🛡️ BAIDS
-**AI Fraud Prevention & Forensic Assistant**
+```python
+class Priyanshu:
+    role = "B.Tech CSE (AI) @ IGDTUW"
 
-AI-driven fraud prevention and digital forensic assistant built to surface malicious patterns and accelerate investigative workflows.
+    focus = [
+        "Machine Learning & Deep Learning",
+        "Cybersecurity & Digital Forensics",
+        "NLP, Computer Vision & Anomaly Detection",
+        "Cloud-Native and Secure Systems"
+    ]
 
-`Python` `AI/ML` `Forensics`
+    research = "Tri-Log Android Forensics — ADCIS 2026"
 
-<a href="https://github.com/priyanshuroy012/-BAIDS-AI-Fraud-Prevention-Forensic-Assistant"><img src="https://img.shields.io/badge/VIEW%20REPO-38BDF8?style=for-the-badge&logo=github&logoColor=030305"/></a>
+    currently = "Building explainable, secure AI systems"
 
-</td>
-<td align="center" width="50%">
-
-### 📡 Tri-Log Correlation Framework
-**Android Anomaly Detection** · 📄 Accepted Paper
-
-Co-authored forensic framework correlating **GPS, CDR, and IPDR** logs to detect anomalies and reconstruct timelines on Android devices.
-
-`Python` `Digital Forensics` `Log Correlation`
-
-<a href="https://github.com/priyanshuroy012/TRI_log-IPDR-CDR-GPS-"><img src="https://img.shields.io/badge/VIEW%20REPO-FF2E97?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### ⚡ GridGuard
-**Load Anomaly Detection · Amazon Winter Hacks 2026**
-
-Automated circuit protection and electrical load anomaly detection prototype running on a serverless AWS backend with a live dashboard.
-
-`Python` `AWS API Gateway` `Amplify` `DynamoDB` `SNS`
-
-<a href="https://github.com/priyanshuroy012/Gridguard"><img src="https://img.shields.io/badge/VIEW%20REPO-FF2E97?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
+    def daily_routine(self):
+        while True:
+            learn()
+            build()
+            experiment()
+            audit()
+```
 
 </td>
-<td align="center" width="50%">
+<td width="38%">
 
-### 🚚 Dellivery NDR Rescue
-**India AI Open (Round 2)**
+**What I work on**
+- Applied ML and model evaluation
+- Digital evidence correlation
+- NLP and phishing detection
+- Fraud and anomaly detection
+- Secure, auditable cloud systems
 
-Non-Delivery Report rescue and intelligence system featuring structured edge-case handling and ML-powered decision support.
-
-`Python` `Machine Learning` `System Design`
-
-<a href="https://github.com/priyanshuroy012/Dellivery_NDR_Rescue"><img src="https://img.shields.io/badge/VIEW%20REPO-38BDF8?style=for-the-badge&logo=github&logoColor=030305"/></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 👤 Offline Facial Recognition
-**Computer Vision & Vector Retrieval**
-
-Air-gapped facial recognition pipeline combining detection/embedding models with encrypted local storage and rapid similarity search.
-
-`Python` `SCRFD` `ArcFace` `FAISS` `SQLCipher` `pgvector`
-
-<a href="https://github.com/priyanshuroy012/Facial_rec"><img src="https://img.shields.io/badge/VIEW%20REPO-38BDF8?style=for-the-badge&logo=github&logoColor=030305"/></a>
-
-</td>
-<td align="center" width="50%">
-
-### 📱 SMS Phishing Detection
-**NLP & ML Classification**
-
-End-to-end machine learning pipeline built to detect and classify malicious SMS phishing attempts with high precision.
-
-`Python` `Jupyter` `NLP` `Scikit-learn`
-
-<a href="https://github.com/priyanshuroy012/SMS_PHISING"><img src="https://img.shields.io/badge/VIEW%20REPO-FF2E97?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 💳 SafeUPI
-**Code Cubicle 6.0 Hackathon**
-
-Digital payment security prototype developed, mentored, and pitched during Code Cubicle 6.0.
-
-`Python` `AI/ML` `FinTech Security`
-
-<!-- ✏️ Add repo link if public -->
-<a href="https://github.com/priyanshuroy012"><img src="https://img.shields.io/badge/VIEW%20REPO-FF2E97?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-
-</td>
-<td align="center" width="50%">
-
-### 🔬 GDG-IGDTUW AI-ML-2
-**Community AI/ML Repository**
-
-Collaborative AI and machine learning projects built with GDG IGDTUW.
-
-`Python` `AI/ML`
-
-<a href="https://github.com/GDG-IGDTUW/AI-ML-2"><img src="https://img.shields.io/badge/VIEW%20REPO-38BDF8?style=for-the-badge&logo=github&logoColor=030305"/></a>
+**Research interests**
+- Explainable AI
+- Digital forensics
+- Trustworthy ML
+- Privacy-aware systems
 
 </td>
 </tr>
 </table>
-</div>
-
-<br/>
 
 ---
 
-## `05` // ACHIEVEMENTS
+## 🧠 Technical Skills
 
-| 🏅 | Milestone |
+| Area | Technologies |
 |---|---|
-| 🥇 | **ISEA (MeitY) Digital Forensics Internship** — **1st Prize (National Level)** |
-| 📄 | **Research Paper Accepted** — *Tri-Log Correlation Framework* (GPS, CDR & IPDR) at an international conference |
-| 🚀 | **India AI Open** — Competing in **Round 2** (*Dellivery NDR Rescue*) |
-| ⚡ | **Amazon Winter Hacks 2026** — Built & deployed *GridGuard* on AWS |
-| 💡 | **Code Cubicle 6.0 & ServiceNow Co-Innovation Day** — Finalist / participant with *SafeUPI* & prototype challenge |
-
-<br/>
+| **Languages & Data** | Python, Java, SQL, SQLite, Pandas |
+| **ML & Deep Learning** | Scikit-learn, Autoencoders, Isolation Forest, LOF, Classification, Anomaly Detection |
+| **NLP & Search** | BERT fine-tuning, FAISS, pgvector, Vector Search |
+| **Computer Vision** | Face Detection, Image Quality Analysis, ONNX |
+| **Cloud & Tools** | AWS Lambda, API Gateway, DynamoDB, SNS, Amplify, Docker, Git, Streamlit |
+| **Core CS** | Data Structures & Algorithms, OOP, DBMS |
 
 ---
 
-## `06` // GITHUB METRICS
+## 🚀 Featured Projects
+
+### 1. Tri-Log: GPS, CDR, IPDR Correlation Framework
+**Python · SQLite · Streamlit · Isolation Forest · Autoencoder · LOF**
+
+[Repository](https://github.com/priyanshuroy012/TRI_log-IPDR-CDR-GPS-)
+
+- Built a four-layer forensic application to normalize and correlate GPS, CDR and IPDR evidence through a nine-stage preprocessing pipeline.
+- Implemented anomaly detection using Isolation Forest, Autoencoder and LOF ensembles.
+- Used chronological train/validation/test splitting to reduce temporal data leakage.
+- Research outcome: co-authored paper accepted at **ADCIS 2026 (Springer LNNS)**.
+
+### 2. GridGuard: Electrical Overload & Grid-Safety Autopilot
+**Python · Scikit-learn · AWS Lambda · API Gateway · DynamoDB · SNS**
+
+[Repository](https://github.com/priyanshuroy012/Gridguard)
+
+- Built a serverless system to detect overload and voltage-sag events on a simulated 5 kW electrical circuit.
+- Applied Isolation Forest and feature-level z-scores to make alerts more interpretable.
+- Designed guarded remediation with allowlisted reversible actions, dry-run checks and operator approval.
+- Added append-only audit records to support traceability and safer automation.
+
+### 3. Phishing Detection Module
+**Python · BERT-Tiny · NLP · Streamlit**
+
+- Fine-tuned a lightweight BERT-Tiny classifier to identify phishing and smishing messages.
+- Evaluated on the UCI SMS Spam Collection using stratified splitting and F1-focused checkpointing.
+- Achieved **99.2% accuracy, 0.97 F1-score, 99.2% precision and 94.7% recall** on the reported evaluation.
+- Recorded **1 false positive among 903 legitimate messages**.
+
+### 4. BAIDS: Banking Registration Fraud Detection
+**Python · Isolation Forest · Autoencoder · Anomaly Detection**
+
+- Built a hybrid Isolation Forest and Autoencoder pipeline for identifying suspicious registration patterns.
+- Reported **92% accuracy** on fraud-pattern identification.
+- Designed rule-based and ML-assisted scoring for SIM-device mismatches and geo-IP conflicts.
+
+### 5. SatQuery: Satellite Query & Change Detection
+**Python · Computer Vision**
+
+- Built a system for natural-language querying and analysis of satellite imagery.
+- Integrated image change detection and evidence verification.
+- Designed confidence-aware responses to communicate uncertainty in model outputs.
+
+---
+
+## 💼 Experience
+
+- **Intern, Facial Recognition for Actionable Intelligence | Delhi Police (via IGDTUW)** — Nov 2026–Present  
+  Working on a CPU-first facial image analysis pipeline involving face detection, image-quality triage, ONNX embeddings and FAISS/pgvector-based Top-5 shortlisting. Specified RBAC, row-level access controls, SHA-256 evidence storage, HMAC audit logs and STRIDE threat analysis.
+
+- **Research Intern | IGDTUW** — Jun 2026–Aug 2026  
+  Co-authored the Tri-Log Android forensics research paper accepted at ADCIS 2026 (Springer LNNS). Designed experiments benchmarking 28 detector ensembles; reported an Autoencoder ROC-AUC of 86.15%.
+
+- **AI/ML Mentor | Google Developers Club (On Campus)** — Sep 2025–Jun 2026  
+  Led the SnowScript winter coding program, managed the public AI-ML-2 repository with six project tracks and a pull-request workflow, and mentored students in ML fundamentals and project development.
+
+- **Digital Forensics Intern | ISEA (MeitY, Government of India)** — Jun 2025–Jul 2025  
+  Led the DIFA Android forensic suite team project, awarded **1st Prize** at the national-level ISEA internship program.
+
+---
+
+## 🏆 Achievements & Recognition
+
+- **1st Prize** — ISEA Digital Forensics Internship (MeitY), DIFA project.
+- **Research Paper Accepted** — ADCIS 2026, MNIT Jaipur; Springer Lecture Notes in Networks and Systems (LNNS).
+- **Finalist, Round 2** — India Innovates; presented at Bharat Mandapam, among the Top 5,000 of 1 crore.
+- **Top 12 of 600+ teams** — Phantom Agents Hackathon, NSUT.
+- **Top 25 of 6,400 teams** — Enactus B-Plan, Krishi Saarthi.
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=priyanshuroy012&show_icons=true&bg_color=030305&title_color=38BDF8&icon_color=FF2E97&text_color=E4E4E7&hide_border=true" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuroy012&layout=compact&bg_color=030305&title_color=38BDF8&text_color=E4E4E7&hide_border=true" alt="Top Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=priyanshuroy012&show_icons=true&theme=tokyonight&hide_border=true&bg_color=05050B&title_color=69C8FF&icon_color=FF4CCB&text_color=E8E8F5" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuroy012&layout=compact&theme=tokyonight&hide_border=true&bg_color=05050B&title_color=69C8FF&text_color=E8E8F5" alt="Top languages"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=priyanshuroy012&background=030305&border=0A0A0F&stroke=38BDF8&ring=38BDF8&fire=FF2E97&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=A1A1AA&dates=71717A&hide_border=true" alt="GitHub Streak"/></a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshuroy012&theme=tokyonight&hide_border=true&background=05050B&ring=FF4CCB&fire=69C8FF&currStreakLabel=69C8FF" alt="GitHub streak"/>
 
 </div>
 
-<br/>
-
 ---
-
-## `07` // LET'S CONNECT
 
 <div align="center">
 
-I'm open to **high-impact internships, research collaborations, and open-source contributions** in AI/ML, Cybersecurity & Digital Forensics.
+### `CODE. LEARN. AUDIT. IMPACT.`
 
-<br/>
-
-<!-- ✏️ Replace with your actual LinkedIn & Gmail -->
-<a href="https://www.linkedin.com/in/your-linkedin-here/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/></a>
-<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/SEND%20AN%20EMAIL-FF2E97?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/></a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
-
-<br/>
-
-**⭐ If you like my work, drop a star on my repos!**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:0A0A0F,100:FF2E97&height=8&section=footer" width="100%" alt="footer"/>
+*Building intelligent systems with security and accountability in mind.*
 
 </div>
