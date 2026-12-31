@@ -5,7 +5,7 @@
   Asset: Upload assets/header.svg to the assets folder in this repo.
   ✏️ Search for "✏️" to update your LinkedIn & Gmail links.
 ============================================================= --><div align="center"><!-- Custom Hero Banner -->
-<img src="/header.svg" width="100%" alt="Priyanshu Roy Banner"/><!-- Typing SVG (Neon Rose) -->
+<img src="header.svg" width="100%" alt="Priyanshu Roy Banner"/><!-- Typing SVG (Neon Rose) -->
 <a href="https://github.com/priyanshuroy012">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2600&pause=900&color=FF2E97&center=true&vCenter=true&width=760&height=46&lines=B.Tech+CSE+(AI)+%40+IGDTUW;1st+Prize+%E2%80%94+ISEA+(MeitY)+Digital+Forensics;Research+Paper+Accepted+%E2%80%94+ADCIS+2026+(Springer+LNNS);AI%2FML+%E2%80%A2+Cybersecurity+%E2%80%A2+Digital+Forensics+%E2%80%A2+Cloud" alt="Typing SVG" />
 </a>
