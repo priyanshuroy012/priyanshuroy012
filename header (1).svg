@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<title>Priyanshu Roy — AI, Machine Learning and Cybersecurity</title>
+<defs>
+<linearGradient id="b"><stop stop-color="#D6F2FF"/><stop offset=".55" stop-color="#38BDF8"/><stop offset="1" stop-color="#648CFF"/></linearGradient>
+<linearGradient id="p"><stop stop-color="#FF66D2"/><stop offset="1" stop-color="#FF2E97"/></linearGradient>
+<radialGradient id="h"><stop stop-color="#163B80" stop-opacity=".65"/><stop offset="1" stop-color="#030305" stop-opacity="0"/></radialGradient>
+<linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C4A"/><stop offset=".5" stop-color="#152B65"/><stop offset="1" stop-color="#080A18"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#38BDF8" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="14" fill="#030305"/><rect width="1200" height="390" rx="14" fill="url(#grid)"/><ellipse cx="940" cy="175" rx="330" ry="270" fill="url(#h)"/>
+<path d="M18 70V18H72M1128 18H1182V70M18 320V372H72M1128 372H1182V320" fill="none" stroke="#FF2E97" stroke-width="2"/><path d="M40 34H330M875 34H1160M40 356H1160" stroke="#38BDF8" stroke-opacity=".5"/>
+<g fill="#C7D2FE" font-family="monospace" font-size="12" letter-spacing="3"><text x="48" y="61">&gt;&gt; BUILDING SECURE, INTELLIGENT SYSTEMS</text><text x="1150" y="61" text-anchor="end">PROFILE // 001</text><text x="48" y="340">AI / ML  •  CYBERSECURITY  •  DIGITAL FORENSICS</text></g>
+<g font-family="Arial,sans-serif" font-weight="800" letter-spacing="1"><text x="47" y="164" font-size="78" fill="url(#b)" filter="url(#g)">PRIYANSHU</text><text x="49" y="241" font-size="82" fill="url(#p)" filter="url(#g)">ROY</text></g>
+<text x="54" y="278" fill="#F4F4F8" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">AI &amp; MACHINE LEARNING  <tspan fill="#FF2E97">|</tspan>  CYBERSECURITY &amp; DIGITAL FORENSICS</text>
+<text x="55" y="305" fill="#A1A1AA" font-family="monospace" font-size="13" letter-spacing="2">APPLIED RESEARCH  •  IGDTUW CSE (AI)  •  SECURE SYSTEMS</text>
+<g transform="translate(56 316)" font-family="monospace" font-size="10"><rect width="192" height="27" rx="5" fill="#090D1B" stroke="#38BDF8"/><text x="12" y="18" fill="#D6F2FF">ADCIS 2026 / SPRINGER</text><rect x="202" width="166" height="27" rx="5" fill="#160916" stroke="#FF2E97"/><text x="214" y="18" fill="#FFD5ED">ISEA / 1ST PRIZE</text></g>
+<g transform="translate(830 38)"><circle cx="160" cy="150" r="150" fill="none" stroke="#FF2E97" stroke-opacity=".55"/><circle cx="160" cy="150" r="132" fill="none" stroke="#38BDF8" stroke-opacity=".55" stroke-dasharray="3 8"/>
+<path d="M48 330C63 266 88 232 133 214L139 190C113 171 102 142 108 108C114 68 140 39 177 39C218 39 245 72 246 112C248 149 231 177 205 193L215 216C264 230 292 269 306 330Z" fill="url(#m)" stroke="#398BFF" stroke-width="2"/>
+<path d="M111 119C120 75 146 52 179 52C209 52 234 76 241 111C219 97 202 91 183 95C158 100 139 114 111 119Z" fill="#05060D" stroke="#38BDF8" stroke-width="2"/>
+<path d="M116 130C139 113 161 107 181 111C201 114 219 127 233 143" fill="none" stroke="#FF2E97" stroke-width="5" stroke-linecap="round" filter="url(#g)"/>
+<path d="M135 148C151 154 168 154 183 148" fill="none" stroke="#D6F2FF" stroke-width="2"/><path d="M195 130L228 142L218 166L192 156Z" fill="#173C86" stroke="#38BDF8" stroke-width="2"/><path d="M147 178L172 187L197 176" fill="none" stroke="#FF2E97" stroke-width="3"/>
+<path d="M137 207L119 246L145 260L164 224L185 260L211 245L190 207" fill="#0A1027" stroke="#38BDF8" stroke-width="2"/><path d="M108 252L85 316M222 251L250 316" stroke="#FF2E97" stroke-width="3"/>
+<path d="M34 150H5M285 150H315M160 0V25M160 280V306" stroke="#9B4DFF"/><g fill="#FF2E97"><circle cx="42" cy="94" r="3"/><circle cx="279" cy="92" r="3"/><circle cx="291" cy="224" r="3"/></g><text x="160" y="350" text-anchor="middle" font-family="monospace" font-size="10" fill="#C084FC" letter-spacing="2">HUMAN × INTELLIGENCE</text></g></svg>
