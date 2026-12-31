@@ -1,33 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-<title id="title">Priyanshu Roy — AI and Cybersecurity</title>
-<desc id="desc">Clean dark technology banner with blue and neon pink typography, a central neural circuit emblem, and a scalloped lower edge.</desc>
-<defs>
- <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D9F5FF"/><stop offset=".55" stop-color="#38BDF8"/><stop offset="1" stop-color="#668BFF"/></linearGradient>
- <linearGradient id="pink"><stop stop-color="#FF83D8"/><stop offset="1" stop-color="#FF2E97"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#153A78" stop-opacity=".5"/><stop offset="1" stop-color="#030305" stop-opacity="0"/></radialGradient>
- <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#38BDF8" stroke-opacity=".055"/></pattern>
-</defs>
-<!-- scalloped lower edge -->
-<path d="M0 0H1200V342 C1178 342 1178 366 1156 366S1134 342 1112 342S1090 366 1068 366S1046 342 1024 342S1002 366 980 366S958 342 936 342S914 366 892 366S870 342 848 342S826 366 804 366S782 342 760 342S738 366 716 366S694 342 672 342S650 366 628 366S606 342 584 342S562 366 540 366S518 342 496 342S474 366 452 366S430 342 408 342S386 366 364 366S342 342 320 342S298 366 276 366S254 342 232 342S210 366 188 366S166 342 144 342S122 366 100 366S78 342 56 342S34 366 12 366Z" fill="#030305" stroke="#38BDF8" stroke-opacity=".7" stroke-width="1.5"/>
-<path d="M0 0H1200V342H0Z" fill="#030305"/><path d="M0 0H1200V342H0Z" fill="url(#grid)"/>
-<ellipse cx="850" cy="180" rx="330" ry="245" fill="url(#aura)"/>
-<path d="M30 78V30H78M1122 30H1170V78" fill="none" stroke="#FF2E97" stroke-width="2"/>
-<path d="M52 96H330M870 96H1148" stroke="#38BDF8" stroke-opacity=".22"/>
-<text x="52" y="62" fill="#A5B4FC" font-family="monospace" font-size="12" letter-spacing="3">ENGINEERING INTELLIGENCE</text>
-<text x="1148" y="62" text-anchor="end" fill="#A5B4FC" font-family="monospace" font-size="12" letter-spacing="3">AI / SECURITY</text>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="800" letter-spacing="1"><text x="54" y="174" font-size="82" fill="url(#blue)" filter="url(#glow)">PRIYANSHU</text><text x="57" y="253" font-size="86" fill="url(#pink)" filter="url(#glow)">ROY</text></g>
-<rect x="59" y="277" width="48" height="3" rx="1.5" fill="#FF2E97"/>
-<text x="59" y="310" fill="#E4E4E7" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" letter-spacing="1.7">AI &amp; MACHINE LEARNING</text>
-<text x="59" y="333" fill="#A1A1AA" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.2">CYBERSECURITY  ·  DIGITAL FORENSICS  ·  RESEARCH</text>
-<!-- simplified neural circuit mark -->
-<g transform="translate(850 180)">
- <circle r="128" fill="none" stroke="#38BDF8" stroke-opacity=".18"/><circle r="108" fill="none" stroke="#FF2E97" stroke-opacity=".34" stroke-dasharray="2 9"/>
- <circle r="82" fill="#081022" fill-opacity=".82" stroke="#38BDF8" stroke-opacity=".55" stroke-width="1.5"/><circle r="60" fill="#0A1022" stroke="#FF2E97" stroke-opacity=".6" stroke-width="1.5"/>
- <g fill="none" stroke-linecap="round" stroke-width="2.2"><path d="M0 -60V-35M0 60V35M-60 0H-35M60 0H35M-43 -43L-25 -25M43 43L25 25M43 -43L25 -25M-43 43L-25 25" stroke="#38BDF8"/><path d="M0 -35L28 -17V17L0 35L-28 17V-17Z" stroke="#FF2E97" stroke-width="2.5"/><path d="M0 -35V-13M28 -17L10 -6M28 17L10 6M0 35V13M-28 17L-10 6M-28 -17L-10 -6" stroke="#9B8CFF"/></g>
- <g fill="#DDF7FF" filter="url(#glow)"><circle cy="-35" r="4"/><circle cx="28" cy="-17" r="4"/><circle cx="28" cy="17" r="4"/><circle cy="35" r="4"/><circle cx="-28" cy="17" r="4"/><circle cx="-28" cy="-17" r="4"/></g>
- <circle r="11" fill="#FF2E97" filter="url(#glow)"/><circle r="4" fill="#FFF"/>
- <g fill="#38BDF8"><circle cy="-128" r="3"/><circle cx="128" r="3"/><circle cy="128" r="3"/><circle cx="-128" r="3"/></g>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
+  <defs>
+    
+    <radialGradient id="blueGlow" cx="76%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45">
+        <animate attributeName="stop-opacity" values="0.28;0.55;0.28" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#121214" stop-opacity="0" />
+    </radialGradient>
 
+    <radialGradient id="roseGlow" cx="34%" cy="54%" r="40%">
+      <stop offset="0%" stop-color="#FF2E97" stop-opacity="0.38">
+        <animate attributeName="stop-opacity" values="0.20;0.46;0.20" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#121214" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="nameGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#818CF8;#FF2E97;#38BDF8" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="52%" stop-color="#F5F5F0">
+        <animate attributeName="stop-color" values="#F5F5F0;#E0F2FE;#FCE7F3;#F5F5F0" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#FF2E97">
+        <animate attributeName="stop-color" values="#FF2E97;#38BDF8;#818CF8;#FF2E97" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    
+    <linearGradient id="taglineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E97" />
+      <stop offset="60%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    
+    <linearGradient id="cardBorderBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <linearGradient id="cardBorderRose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E97" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.4" />
+    </linearGradient>
+
+    
+    <filter id="neonSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#FF2E97" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="420" fill="#121214" />
+  <rect width="1200" height="420" fill="url(#grid)" />
+
+  
+  <rect width="1200" height="420" fill="url(#blueGlow)" />
+  <rect width="1200" height="420" fill="url(#roseGlow)" />
+
+  
+  <text x="68" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#A1A1AA">
+    B.TECH CSE (AI) // IGDTUW // AI &amp; DIGITAL FORENSICS
+  </text>
+  <text x="580" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#71717A">
+    FOLIO // 2026-2027
+  </text>
+
+  
+  <text x="65" y="212" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-weight="700" font-size="70" letter-spacing="3" fill="url(#nameGradient)" filter="url(#neonSoft)">
+    PRIYANSHU ROY
+  </text>
+
+  
+  <text x="68" y="264" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-style="italic" font-size="34" fill="url(#taglineGradient)">
+    Romanticize your discipline.
+    <animate attributeName="opacity" values="0.80;1;0.80" dur="4.5s" repeatCount="indefinite" />
+  </text>
+
+  
+  <rect x="68" y="284" width="520" height="2.5" rx="1" fill="url(#accentLine)">
+    <animate attributeName="width" values="140;560;140" dur="8s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <text x="68" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" letter-spacing="0.8" fill="#D4D4D8">
+    Exploring the intersection of artificial intelligence,
+  </text>
+  <text x="68" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" letter-spacing="0.8" fill="#A1A1AA">
+    digital forensics &amp; secure architecture.
+  </text>
+
+  
+  <g transform="translate(835, 62)">
+    
+    <rect x="60" y="20" width="230" height="260" rx="8" fill="none" stroke="url(#cardBorderRose)" stroke-width="1.5" stroke-opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="6s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="14" y="50" width="230" height="214" rx="8" fill="#0D0D10" fill-opacity="0.82" stroke="url(#cardBorderBlue)" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#A1A1AA">
+      <circle cx="36" cy="76" r="4" fill="#FF2E97" />
+      <circle cx="52" cy="76" r="4" fill="#38BDF8" />
+      <circle cx="68" cy="76" r="4" fill="#52525B" />
+      <text x="34" y="116" fill="#38BDF8">const</text>
+      <text x="76" y="116" fill="#F5F5F0">status =</text>
+      <text x="34" y="140" fill="#FF2E97">"BUILDING_SECURE_AI";</text>
+      <text x="34" y="176" fill="#71717A">// ISEA National #1</text>
+      <text x="34" y="198" fill="#71717A">// Tri-Log Research</text>
+      <text x="34" y="220" fill="#71717A">// India AI Open R2</text>
+      
+      <rect x="34" y="234" width="8" height="14" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+      </rect>
+    </g>
+  </g>
+</svg>
